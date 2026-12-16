@@ -1,0 +1,11 @@
+{
+  "location_name": "Home",
+  "latitude": 13.0827,
+  "longitude": 80.2707,
+  "timezone": "Asia/Kolkata",
+  "vehicles": "car, bike",
+  "gmail_address": "rm28072011@gmail.com",
+  "receiver": "mruthra144@gmail.com",
+  "sender_name": "Weather Agent",
+  "forecast_hours": 12
+}
